@@ -1,0 +1,11 @@
+ര# robots.txt 는 호스트 루트에서만 읽힌다.
+#
+# 실제 사이트는 /walapp/ 아래에 있고 그쪽에도 robots.txt 가 있지만,
+# https://adk24211.github.io/walapp/robots.txt 는 크롤러가 보는 자리가 아니다.
+# 규격상 https://adk24211.github.io/robots.txt 한 곳만 유효하다.
+# 그래서 사이트맵 위치를 여기서 알린다.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://adk24211.github.io/walapp/sitemap.xml
