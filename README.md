@@ -20,7 +20,7 @@ AdSense(및 IAB ads.txt 규격)는 `ads.txt` 를 **호스트 루트에서만** �
 | 파일 | 역할 |
 |------|------|
 | `ads.txt` | 승인된 판매자 선언. 게시자 ID 가 바뀌면 여기도 바꿔야 합니다 |
-| `index.html` | 루트로 들어온 방문자를 `/walapp/` 로 보냅니다. Google 은 사이트 이름과 파비콘을 호스트 루트에서 읽으므로, 사이트 전체의 파비콘 링크·`og:site_name`·WebSite JSON-LD(사이트 이름 'Walapp')도 여기 둡니다 |
+| `index.html` | 루트의 소개 페이지 — Walapp 이 무엇인지, 계산기 7개와 해설 글로 가는 링크, 계산 방법. 2026-12-24 까지는 0초 meta refresh 로 `/walapp/` 에 넘기는 두 문장짜리 페이지였는데, AdSense 가 '가치가 별로 없는 콘텐츠'로 반려해서 자동으로 넘기지 않는 소개 페이지로 바꿨습니다(canonical 은 자기 자신). 해마다 바뀌는 금액·건수는 적지 않습니다(이 저장소는 매일 빌드되지 않습니다). Google 은 사이트 이름과 파비콘을 호스트 루트에서 읽으므로, 사이트 전체의 파비콘 링크·`og:site_name`·WebSite JSON-LD(사이트 이름 'Walapp')도 여기 둡니다 |
 | `favicon.ico` | 사이트 전체의 파비콘(Walapp 왈라비 그림). walapp 저장소의 `assets/images/favicon.ico` 와 같은 파일이라, 바꿀 때는 두 곳을 함께 바꿉니다 |
 | `.nojekyll` | Jekyll 처리를 건너뜁니다 — ads.txt 를 손대지 않고 그대로 서빙 |
 
